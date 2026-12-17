@@ -1,8 +1,8 @@
 # Three Grandsons Are Coming Sunday
 
-[![make.fun](https://img.shields.io/badge/make.fun-Grandma%27s%20Funniest%20One--Liner-blue)](https://make.fun/c/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e)
-[![Competition](https://img.shields.io/badge/competition-u--quiet--sparrow--22--9206-green)](https://make.fun/c/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e)
-[![Python](https://img.shields.io/badge/Python-stdlib-yellow)](https://make.fun/c/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e)
+[![make.fun](https://make.fun/badge/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e)
+[![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/heruruben-hub/sparrow-22-9206-grandma-s-funniest-one-l-20261217/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/leaderboard)
+[![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e/heruruben-hub/sparrow-22-9206-grandma-s-funniest-one-l-20261217/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-grandma-s-funniest-one-liner-5888f37e)
 
 An entry for **Grandma's Funniest One-Liner** on make.fun: the funniest
 one-line text a grandma would send, in at most 120 characters.
