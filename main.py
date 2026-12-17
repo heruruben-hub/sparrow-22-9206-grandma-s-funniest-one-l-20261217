@@ -9,9 +9,9 @@ Writes one original grandma text (at most 120 characters) to
 import os
 
 LINE = (
-    "Honey, I told the church ladies you're single. "
-    "Three grandsons are coming Sunday. "
-    "Wear the blue shirt. Love, Grandma"
+    "Honey, I told church you're single. "
+    "Sunday: three grandsons, two casseroles, zero escape. "
+    "Wear blue. Love, Grandma"
 )
 
 
